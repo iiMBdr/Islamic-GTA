@@ -4,6 +4,22 @@ A lightweight, zero-stutter, open-source native C++ (`.asi`) mod for **GTA VI PC
 
 ---
 
+## Screenshots (Before & After)
+
+| Vice Beach — Before | Vice Beach — After (`Islamic GTA`) |
+|---|---|
+| ![Beach Before](assets/beach-before.jpg) | ![Beach After](assets/beach-after.jpg) |
+
+| Club — Before | Club — After (`Islamic GTA`) |
+|---|---|
+| ![Club Before](assets/club-before.jpg) | ![Club After](assets/club-after.jpg) |
+
+| Lucia Shower Scene — After (`Islamic GTA`) |
+|---|
+| ![Lucia Shower After](assets/shower-after.jpg) |
+
+---
+
 ## Features
 
 - **Full-World Spawn-Range Coverage (`150–300m`):** Scans the live `CPedPool` directly rather than a 30m nearby radius, dressing NPCs as soon as they spawn into the world — before you walk near them.

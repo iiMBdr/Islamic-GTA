@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.jpg" alt="Islamic GTA Cover" width="380" />
+</p>
+
 # Islamic GTA (Modest Leonida) for GTA VI PC
 
 A lightweight, zero-stutter, open-source native C++ (`.asi`) mod for **GTA VI PC** (`1.0.2.1`) that automatically dresses revealing NPCs (bikinis, swimsuits, bras, lingerie, underwear, short skirts/shorts, beach mesh wraps, tank tops, and shirtless peds — both women and men) in full-length, gender-matched retail clothing **at full spawn range (`150–300m`)** — so beaches, clubs, and streets stay modest from the very start!

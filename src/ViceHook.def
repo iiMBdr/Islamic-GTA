@@ -1,0 +1,12 @@
+LIBRARY ViceHook.dll
+EXPORTS
+    getGameBase
+    logLine
+    nativeCall
+    nativeExists
+    nativeInit
+    nativePush64
+    scriptRegister
+    scriptUnregister
+    scriptWait
+    showNotification
